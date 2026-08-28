@@ -112,11 +112,5 @@ Passionate about **AI, Machine Learning & Data Science**, with a curiosity for u
 ---
 
 <p align="center">
-  👀 Profile Views
-  <br>
-  <img src="https://komarev.com/ghpvc/?username=AdeshSrivastava-06&icon=9&color=12" alt="Profile Views" />
-</p>
-
-<p align="center">
   <i>Building. Learning. Experimenting. 🚀</i>
 </p><!--
