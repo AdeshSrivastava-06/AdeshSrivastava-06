@@ -77,7 +77,6 @@ Passionate about **AI, Machine Learning & Data Science**, with a curiosity for u
 
 ## 🏆 Hackathons & Achievements
 
-- 🏅 Participated in multiple national-level hackathons
 - 🚀 Built and shipped AI-powered projects during hackathons
 - 🥇 Podium finish at **AXION Hackathon**
 - 💻 Participated in **OSDHack 2026 — On-Device AI**
