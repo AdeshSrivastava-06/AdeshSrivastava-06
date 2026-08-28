@@ -7,8 +7,7 @@
 Passionate about **AI, Machine Learning & Data Science**, with a curiosity for understanding how things work and experimenting with new technologies.
 
 🏆 Hackathon enthusiast  
-🧠 Exploring **Deep Learning, PyTorch, Computer Vision & Reinforcement Learning**  
-🍳 Passionate about cooking — my favorite break from debugging  
+🧠 Exploring **Deep Learning, PyTorch, Computer Vision & Reinforcement Learning**    
 🔍 Curious by nature, always learning something new
 
 
