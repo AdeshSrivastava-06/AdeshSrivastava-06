@@ -88,13 +88,16 @@ Passionate about **AI, Machine Learning & Data Science**, with a curiosity for u
 
 ## 📊 GitHub Stats
 
-![Adesh's GitHub Stats](https://github-readme-stats.shion.dev/api?username=AdeshSrivastava-06&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false)
+## 📊 GitHub Stats
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=AdeshSrivastava-06&theme=vue-dark&hide_border=false)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=AdeshSrivastava-06&theme=vue-dark&hide_border=false&include_all_commits=true&count_private=true" height="180" />
+  <img src="https://streak-stats.demolab.com?user=AdeshSrivastava-06&theme=vue-dark&hide_border=false" height="180" />
+</p>
 
-![Top Languages](https://github-readme-stats.shion.dev/api/top-langs/?username=AdeshSrivastava-06&theme=vue-dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
----
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdeshSrivastava-06&theme=vue-dark&hide_border=false&layout=compact&langs_count=8" height="180" />
+</p>
 
 ## 🌐 Connect With Me
 
