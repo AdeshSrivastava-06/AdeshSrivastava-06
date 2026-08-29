@@ -86,7 +86,6 @@ Passionate about **AI, Machine Learning & Data Science**, with a curiosity for u
 
 ## 📊 GitHub Stats
 
-# 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.shion.dev/api?username=AdeshSrivastava-06&theme=gruvbox_light&hide_border=false&include_all_commits=false&count_private=false" />
