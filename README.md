@@ -2,7 +2,7 @@
 
 # Adesh Srivastava
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=3500&pause=1600&color=8B949E&center=true&vCenter=true&width=750&height=45&lines=Machine+Learning+%7C+Data+Science;LLM+Systems+%7C+AI+Evaluation;Python+%7C+PyTorch" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=3500&pause=1600&color=2563EB&center=true&vCenter=true&width=750&height=45&lines=Machine+Learning+%7C+Data+Science;LLM+Systems+%7C+AI+Evaluation;Python+%7C+PyTorch" alt="Typing SVG" />
 
 <br/>
 
