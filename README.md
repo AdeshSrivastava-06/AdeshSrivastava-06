@@ -1,98 +1,157 @@
-# 👋 Hi, I'm Adesh Srivastava
+<div align="center">
 
-### 🤖 AI/ML | Data Science | Python Developer
+# Adesh Srivastava
 
-🎓 Third-year B.E. Information Technology student at Saraswati College of Engineering, Mumbai.
+<img src="https://readme-typing-svg.demolab.com?font=Inter&size=22&duration=3500&pause=1600&color=8B949E&center=true&vCenter=true&width=750&height=45&lines=Machine+Learning+%7C+Data+Science;LLM+Systems+%7C+AI+Evaluation;Python+%7C+PyTorch" alt="Typing SVG" />
 
-Passionate about **AI, Machine Learning & Data Science**, with a curiosity for understanding how things work and experimenting with new technologies.
+<br/>
 
-🏆 Hackathon enthusiast  
-🧠 Exploring **Deep Learning, PyTorch, Computer Vision & Reinforcement Learning**    
-🔍 Curious by nature, always learning something new
+<a href="https://www.linkedin.com/in/adesh-srivastava-038a2037a/">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+</a>
+&nbsp;&nbsp;
+<a href="mailto:adeshsrivastava250606@gmail.com">
+  <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+</a>
 
-
-## 🛠️ Tech Stack
-
-### 🤖 AI / Machine Learning / Data Science
-
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2.svg?style=for-the-badge&logo=mlflow&logoColor=white)
-
-### ⚙️ Backend & APIs
-
-![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white)
-![Django REST](https://img.shields.io/badge/Django%20REST-ff1709?style=for-the-badge&logo=django&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-
-### 🌐 Frontend
-
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### 🗄️ Databases
-
-![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
-
-### ☁️ Cloud & Deployment
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=white)
+</div>
 
 ---
 
-## 🚀 Featured Projects
+## About Me
 
-### 🧠 OmniRecall
-> An offline-first AI desktop application that creates a searchable memory of your screen activity.
+I'm an Information Technology student interested in Machine Learning and Data Science. I enjoy building practical applications involving machine learning, data-driven systems, and AI technologies.
 
-**Tech:** Python • FastAPI • React • OCR • Embeddings • ChromaDB • Ollama
-
----
-
-### 📊 AI-Powered Competitive Exam Analytics
-> A data-driven platform for analyzing JEE/NEET performance and generating meaningful insights.
-
-**Tech:** Python • Django REST • Machine Learning • React • Database
+My current interests include deep learning, model evaluation, LLM systems, and AI agent evaluation.
 
 ---
 
-### 🛡️ TechSentry
-> An AI-powered tech intelligence platform that aggregates insights from research papers, patents, and company data to help track emerging technologies and innovation trends.
+## Tech Stack
 
-**Tech:** Django • React • Python • AI/ML • NLP • Web Scraping • REST API
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
+</p>
+
+### Machine Learning & Data Science
+
+<p>
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/XGBoost-189FDD?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/EDA-4C8EDA?style=for-the-badge" alt="EDA" />
+  <img src="https://img.shields.io/badge/Feature_Engineering-555555?style=for-the-badge" alt="Feature Engineering" />
+  <img src="https://img.shields.io/badge/SHAP-6A5ACD?style=for-the-badge" alt="SHAP" />
+  <img src="https://img.shields.io/badge/LIME-2E8B57?style=for-the-badge" alt="LIME" />
+</p>
+
+### LLM & AI Systems
+
+<p>
+  <img src="https://img.shields.io/badge/LLMs-111111?style=for-the-badge" alt="LLMs" />
+  <img src="https://img.shields.io/badge/RAG-4B6584?style=for-the-badge" alt="RAG" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/LangGraph-2B6CB0?style=for-the-badge" alt="LangGraph" />
+  <img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge" alt="Ollama" />
+  <img src="https://img.shields.io/badge/LangSmith-6B46C1?style=for-the-badge" alt="LangSmith" />
+  <img src="https://img.shields.io/badge/LLM_Evaluation-7057FF?style=for-the-badge" alt="LLM Evaluation" />
+  <img src="https://img.shields.io/badge/Agent_Evaluation-7057FF?style=for-the-badge" alt="Agent Evaluation" />
+</p>
+
+### Backend & Frontend
+
+<p>
+  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+</p>
+
+### Databases & Tools
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
+</p>
 
 ---
 
-## 🏆 Hackathons & Achievements
+## Featured Projects
 
-- 🚀 Built and shipped AI-powered projects during hackathons
-- 🥇 Podium finish at **AXION Hackathon**
-- 💻 Participated in **OSDHack 2026 — On-Device AI**
-- 🤖 Worked on projects involving AI, ML, NLP and offline-first systems
+### AegisFlow
+**AI Agent Security & Runtime Control Plane**
 
+A security layer that intercepts AI agent tool actions before execution and evaluates them through policy enforcement.
 
+- Risk-based ALLOW, PAUSE, and BLOCK decisions.
+- Field-scoped provenance and human approval workflows.
+- Prompt-injection detection and action validation.
+- Reversible actions, rollback mechanisms, and SHA-256 state verification.
 
+[Repository](https://github.com/AdeshSrivastava-06/AegisFlow)
 
-## 🌐 Connect With Me
+### TechSentry
+**Modular Intelligence & Monitoring Platform**
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/adeshsrivastava79)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/adesh-srivastava-038a2037a/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:adeshSrivastava250606@gmail.com)
+A modular platform integrating external data sources through Django services and a React interface.
+
+- Integrates 8 external APIs through modular service adapters.
+- Parallel processing pipelines and caching.
+- Multi-level TRL scoring with confidence estimation.
+- JWT-secured REST API.
+
+[Repository](https://github.com/AdeshSrivastava-06/TechSentry)
+
+### VortexXAI
+**Weather-Based Forecast Risk Detection**
+
+A machine learning system for identifying weather-related forecast risks using ensemble learning and explainability techniques.
+
+- ConvLSTM, LightGBM, and CatBoost.
+- SHAP and LIME for model interpretability.
+- Weather-feature-based risk analysis.
+- FastAPI backend and interactive React interface.
+
+[Repository](https://github.com/AdeshSrivastava-06/VortexXAI)
 
 ---
 
-<p align="center">
-  <i>Building. Learning. Experimenting. 🚀</i>
-</p><!--
+## GitHub Statistics
+
+<div align="center">
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api?username=AdeshSrivastava-06&show_icons=true&theme=github_dark&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&icon_color=58A6FF&border_color=30363D&border_radius=10" width="100%" alt="GitHub Stats" />
+    </td>
+    <td width="50%" align="center">
+      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=AdeshSrivastava-06&layout=compact&theme=github_dark&bg_color=0D1117&title_color=C9D1D9&text_color=8B949E&border_color=30363D&border_radius=10" width="100%" alt="Top Languages" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="https://streak-stats.demolab.com?user=AdeshSrivastava-06&theme=github-dark-blue&hide_border=false&border=30363D&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=C9D1D9&sideLabels=8B949E&dates=8B949E" width="100%" alt="GitHub Streak" />
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+
+<div align="center">
+  <sub>Building, learning, and experimenting with Machine Learning and AI.</sub>
+</div>
