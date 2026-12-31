@@ -86,45 +86,28 @@ My current interests include deep learning, model evaluation, LLM systems, and A
 </p>
 
 ---
-
 ## Featured Projects
 
-### AegisFlow
+### [AegisFlow](https://github.com/AdeshSrivastava-06/AegisFlow)
 **AI Agent Security & Runtime Control Plane**
 
-A security layer that intercepts AI agent tool actions before execution and evaluates them through policy enforcement.
+- Intercepts AI agent tool actions before execution to prevent unsafe or unauthorized operations.
+- Enforces risk-based ALLOW, PAUSE, and BLOCK decisions using provenance verification and human approval.
+- Evaluated across 738 test cases with zero grant bypasses.
 
-- Risk-based ALLOW, PAUSE, and BLOCK decisions.
-- Field-scoped provenance and human approval workflows.
-- Prompt-injection detection and action validation.
-- Reversible actions, rollback mechanisms, and SHA-256 state verification.
-
-[Repository](https://github.com/AdeshSrivastava-06/AegisFlow)
-
-### TechSentry
+### [TechSentry](https://github.com/AdeshSrivastava-06/TechSentry)
 **Modular Intelligence & Monitoring Platform**
 
-A modular platform integrating external data sources through Django services and a React interface.
+- Integrates 8 external APIs through modular Django service adapters.
+- Uses parallel processing, caching, and multi-level Technology Readiness Level (TRL) scoring.
+- Provides a JWT-secured REST API and React interface.
 
-- Integrates 8 external APIs through modular service adapters.
-- Parallel processing pipelines and caching.
-- Multi-level TRL scoring with confidence estimation.
-- JWT-secured REST API.
-
-[Repository](https://github.com/AdeshSrivastava-06/TechSentry)
-
-### VortexXAI
+### [VortexXAI](https://github.com/AdeshSrivastava-06/VortexXAI)
 **Weather-Based Forecast Risk Detection**
 
-A machine learning system for identifying weather-related forecast risks using ensemble learning and explainability techniques.
-
-- ConvLSTM, LightGBM, and CatBoost.
-- SHAP and LIME for model interpretability.
-- Weather-feature-based risk analysis.
-- FastAPI backend and interactive React interface.
-
-[Repository](https://github.com/AdeshSrivastava-06/VortexXAI)
-
+- Identifies weather-related forecast risks using machine learning and deep learning.
+- Combines ConvLSTM, LightGBM, and CatBoost with SHAP and LIME interpretability.
+- Delivers forecast insights through FastAPI and interactive React visualizations.
 ---
 
 ## GitHub Statistics
